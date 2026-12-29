@@ -2,13 +2,9 @@
   <strong>MSc Student in Data Science · HSE University</strong>
 </p>
 
-### Areas of interest
-
-- Machine Learning & Deep Learning
-- Natural Language Processing & Large Language Models
-- AI Agents
-
-### Tools & technologies
+Machine Learning & Deep Learning   
+Natural Language Processing & Large Language Models  
+AI Agents
 
 <p>
   <img alt="Python" src="https://img.shields.io/badge/Python-3776ab?style=flat-square&amp;logo=python&amp;logoColor=white">
